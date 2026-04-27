@@ -1,0 +1,39 @@
+GreenHomeAI v2 — Data Quality Report
+==================================================
+
+Total rows   : 1,338,001
+Total columns: 25
+
+CO2 Target (co2_kg_per_year):
+  Mean  :      4,908 kg/yr
+  Median:      4,042 kg/yr
+  Std   :      3,819 kg/yr
+  Min   :         16 kg/yr
+  Max   :     27,184 kg/yr
+
+All Features:
+  county                                   object       nulls: 0
+  house_type                               object       nulls: 0
+  year_built                               int64        nulls: 0
+  floor_area_m2                            float64      nulls: 0
+  total_floor_area_m2                      float64      nulls: 0
+  wall_area_m2                             float64      nulls: 0
+  roof_area_m2                             float64      nulls: 0
+  window_area_m2                           float64      nulls: 0
+  num_storeys                              int64        nulls: 0
+  uvalue_wall                              float64      nulls: 0
+  uvalue_roof                              float64      nulls: 0
+  uvalue_floor                             float64      nulls: 0
+  uvalue_window                            float64      nulls: 0
+  uvalue_door                              float64      nulls: 0
+  low_energy_lighting_pct                  float64      nulls: 0
+  roof_type                                object       nulls: 0
+  heating_fuel                             object       nulls: 0
+  water_heating_fuel                       object       nulls: 0
+  heating_efficiency                       float64      nulls: 0
+  wall_type                                object       nulls: 0
+  co2_kg_per_year                          float64      nulls: 0
+  house_age_band                           object       nulls: 0
+  heat_loss_proxy                          float64      nulls: 0
+  heating_fuel_group                       object       nulls: 0
+  window_wall_ratio                        float64      nulls: 0

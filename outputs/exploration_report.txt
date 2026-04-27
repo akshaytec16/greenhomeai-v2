@@ -1,0 +1,865 @@
+GreenHomeAI v2 — BER Dataset Exploration Report
+============================================================
+Total rows   : 1,364,642
+Total columns: 211
+
+── CO2 / Emissions Columns ──────────────────────────────
+  CO2Rating
+    non-null: 1,364,642  (100.0%)
+    min=-258.25  max=10541.00  mean=46.73
+  CO2Lighting
+    non-null: 1,334,103  (97.8%)
+    min=9.42  max=18369.26  mean=249.63
+  CO2PumpsFans
+    non-null: 1,334,103  (97.8%)
+    min=0.00  max=5066.10  mean=126.02
+  CO2MainWater
+    non-null: 1,324,295  (97.0%)
+    min=-5678.34  max=154279.49  mean=919.63
+  CO2MainSpace
+    non-null: 1,324,295  (97.0%)
+    min=-2178.03  max=1117670.65  mean=3090.71
+  CO2SecondarySpace
+    non-null: 985,711  (72.2%)
+    min=-847.01  max=456007.94  mean=1042.20
+  CO2SupplementaryWater
+    non-null: 504,277  (37.0%)
+    min=-970.39  max=3619.37  mean=326.90
+  FirstEnerProdCO2EmissionFactor
+    non-null: 1,340,835  (98.3%)
+    min=0.00  max=12.00  mean=0.04
+  FirstEnerConsumedCO2EmissionFactor
+    non-null: 1,340,835  (98.3%)
+    min=0.00  max=30.49  mean=0.00
+  SecondEnerProdCO2EmissionFactor
+    non-null: 1,339,363  (98.1%)
+    min=0.00  max=18.12  mean=0.00
+  SecondEnerConsumedCO2EmissionFactor
+    non-null: 1,339,363  (98.1%)
+    min=0.00  max=7.00  mean=0.00
+  ThirdEnerProdCO2EmissionFactor
+    non-null: 1,339,365  (98.1%)
+    min=0.00  max=2.24  mean=0.00
+  ThirdEnerConsumedCO2EmissionFactor
+    non-null: 1,339,362  (98.1%)
+    min=0.00  max=0.00  mean=0.00
+  TotalCO2Emissions
+    non-null: 23,804  (1.7%)
+    min=0.00  max=0.72  mean=0.15
+
+── Energy Columns ───────────────────────────────────────
+  EnergyRating  —  0 non-null (0.0%)
+  DeliveredLightingEnergy  —  1,334,103 non-null (97.8%)
+  DeliveredEnergyPumpsFans  —  1,334,103 non-null (97.8%)
+  DeliveredEnergyMainWater  —  1,326,219 non-null (97.2%)
+  DeliveredEnergyMainSpace  —  1,326,219 non-null (97.2%)
+  PrimaryEnergyLighting  —  1,347,591 non-null (98.8%)
+  PrimaryEnergyPumpsFans  —  1,347,591 non-null (98.8%)
+  PrimaryEnergyMainWater  —  1,345,667 non-null (98.6%)
+  PrimaryEnergyMainSpace  —  1,345,667 non-null (98.6%)
+  LowEnergyLightingPercent  —  1,364,642 non-null (100.0%)
+  TotalDeliveredEnergy  —  463,570 non-null (34.0%)
+  DeliveredEnergySecondarySpace  —  987,635 non-null (72.4%)
+  DeliveredEnergySupplementaryWater  —  504,277 non-null (37.0%)
+  PrimaryEnergySecondarySpace  —  1,345,667 non-null (98.6%)
+  PrimaryEnergySupplementaryWater  —  1,347,591 non-null (98.8%)
+  FirstEnergyTypeId  —  1,340,836 non-null (98.3%)
+  FirstEnergyType_Description  —  0 non-null (0.0%)
+  FirstEnerProdDelivered  —  1,340,836 non-null (98.3%)
+  FirstEnerConsumedDelivered  —  1,340,832 non-null (98.3%)
+  SecondEnergyTypeId  —  1,339,365 non-null (98.1%)
+  SecondEnergyType_Description  —  0 non-null (0.0%)
+  SecondEnerProdDelivered  —  1,339,365 non-null (98.1%)
+  SecondEnerConsumedDelivered  —  1,339,362 non-null (98.1%)
+  ThirdEnergyTypeId  —  1,339,365 non-null (98.1%)
+  ThirdEnergyType_Description  —  3 non-null (0.0%)
+  ThirdEnerProdDelivered  —  1,339,365 non-null (98.1%)
+  ThirdEnerConsumedDelivered  —  1,339,362 non-null (98.1%)
+  TotalPrimaryEnergyFact  —  23,804 non-null (1.7%)
+
+── All Columns: Null % and Sample Values ────────────────
+  [100.0% full]  CountyName
+            sample: ['Co. Wexford', 'Co. Meath', 'Co. Dublin']
+  [100.0% full]  DwellingTypeDescr
+            sample: ['End of terrace house', 'Detached house', 'Top-floor apartment']
+  [100.0% full]  Year_of_Construction
+            sample: [1990, 1900, 1890]
+  [100.0% full]  TypeofRating
+            sample: ['Existing       ', 'Existing       ', 'Existing       ']
+  [100.0% full]  EnergyRating
+            sample: ['C2', 'C3', 'B2']
+  [100.0% full]  BerRating
+            sample: [188.62, 218.0, 117.4]
+  [100.0% full]  GroundFloorArea(sq m)
+            sample: [65.66, 292.32, 82.39]
+  [100.0% full]  UValueWall
+            sample: [0.3, 1.43, 0.23]
+  [100.0% full]  UValueRoof
+            sample: [0.13, 0.51, 0.29]
+  [100.0% full]  UValueFloor
+            sample: [0.64, 0.39, 0.0]
+  [100.0% full]  UValueWindow
+            sample: [2.7, 2.22, 2.0]
+  [100.0% full]  UvalueDoor
+            sample: [0.0, 3.0, 3.0]
+  [100.0% full]  WallArea
+            sample: [78.06, 236.58, 39.8]
+  [100.0% full]  RoofArea
+            sample: [32.83, 156.03, 82.39]
+  [100.0% full]  FloorArea
+            sample: [32.83, 163.52, 0.0]
+  [100.0% full]  WindowArea
+            sample: [10.44, 58.73, 8.48]
+  [100.0% full]  DoorArea
+            sample: [0.0, 1.97, 1.52]
+  [100.0% full]  NoStoreys
+            sample: [2, 2, 1]
+  [100.0% full]  CO2Rating
+            sample: [46.58, 56.86, 22.41]
+  [ 98.3% full]  MainSpaceHeatingFuel
+            sample: ['Heating Oil                   ', 'Heating Oil                   ', 'Mains Gas                     ']
+  [ 98.3% full]  MainWaterHeatingFuel
+            sample: ['Heating Oil                   ', 'Heating Oil                   ', 'Mains Gas                     ']
+  [ 98.3% full]  HSMainSystemEfficiency
+            sample: [93.0, 94.1, 91.1]
+  [100.0% full]  MultiDwellingMPRN
+            sample: ['NO', 'NO', 'NO']
+  [100.0% full]  TGDLEdition
+            sample: [0, 0, 0]
+  [100.0% full]  MPCDERValue
+            sample: [47.12, 36.33, 23.87]
+  [ 98.3% full]  HSEffAdjFactor
+            sample: [0.95, 1.0, 0.95]
+  [ 98.3% full]  HSSupplHeatFraction
+            sample: [0.1, 0.1, 0.0]
+  [ 98.3% full]  HSSupplSystemEff
+            sample: [55.0, 30.0, 0.0]
+  [ 98.3% full]  WHMainSystemEff
+            sample: [93.0, 94.1, 91.1]
+  [ 98.3% full]  WHEffAdjFactor
+            sample: [0.95, 1.0, 0.95]
+  [ 98.3% full]  SupplSHFuel
+            sample: [15.0, 8.0, 1.0]
+  [ 98.3% full]  SupplWHFuel
+            sample: [28.0, 1.0, 1.0]
+  [ 98.3% full]  SHRenewableResources
+            sample: [2.0, 2.0, 2.0]
+  [ 98.3% full]  WHRenewableResources
+            sample: [2.0, 2.0, 2.0]
+  [ 98.3% full]  NoOfChimneys
+            sample: [1.0, 2.0, 0.0]
+  [ 98.3% full]  NoOfOpenFlues
+            sample: [0.0, 0.0, 2.0]
+  [ 98.3% full]  NoOfFansAndVents
+            sample: [1.0, 3.0, 0.0]
+  [ 96.9% full]  NoOfFluelessGasFires
+            sample: [0.0, 0.0, 0.0]
+  [ 98.3% full]  DraftLobby
+            sample: ['NO', 'NO', 'NO']
+  [ 98.3% full]  VentilationMethod
+            sample: ['Natural vent.', 'Natural vent.', 'Natural vent.']
+  [ 98.3% full]  FanPowerManuDeclaredValue
+            sample: [0.0, 0.0, 0.0]
+  [ 98.3% full]  HeatExchangerEff
+            sample: [0.0, 0.0, 0.0]
+  [ 98.3% full]  StructureType
+            sample: ['Masonry                       ', 'Masonry                       ', 'Masonry                       ']
+  [ 98.3% full]  SuspendedWoodenFloor
+            sample: ['No                            ', 'No                            ', 'No                            ']
+  [ 98.3% full]  PercentageDraughtStripped
+            sample: [100.0, 100.0, 100.0]
+  [ 98.3% full]  NoOfSidesSheltered
+            sample: [2.0, 0.0, 2.0]
+  [ 98.3% full]  PermeabilityTest
+            sample: ['NO', 'NO', 'NO']
+  [ 98.3% full]  PermeabilityTestResult
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  TempAdjustment
+            sample: [0.6, 0.0, 0.0]
+  [100.0% full]  HeatSystemControlCat
+            sample: [1, 3, 3]
+  [100.0% full]  HeatSystemResponseCat
+            sample: [1, 1, 1]
+  [100.0% full]  NoCentralHeatingPumps
+            sample: [1, 5, 1]
+  [100.0% full]  CHBoilerThermostatControlled
+            sample: ['NO ', 'YES', 'NO ']
+  [100.0% full]  NoOilBoilerHeatingPumps
+            sample: [1, 1, 0]
+  [100.0% full]  OBBoilerThermostatControlled
+            sample: ['NO ', 'YES', 'NO ']
+  [100.0% full]  OBPumpInsideDwelling
+            sample: ['NO ', 'YES', 'NO ']
+  [100.0% full]  NoGasBoilerHeatingPumps
+            sample: [0, 0, 1]
+  [100.0% full]  WarmAirHeatingSystem
+            sample: ['NO ', 'NO ', 'NO ']
+  [100.0% full]  UndergroundHeating
+            sample: ['NO ', 'NO ', 'NO ']
+  [100.0% full]  GroundFloorUValue
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  DistributionLosses
+            sample: [256.597, 635.23, 294.975]
+  [ 48.6% full]  StorageLosses
+            sample: ['YES', 'YES', 'NO ']
+  [ 48.6% full]  ManuLossFactorAvail
+            sample: ['NO ', 'NO ', 'YES']
+  [ 48.6% full]  SolarHotWaterHeating
+            sample: ['NO ', 'NO ', 'NO ']
+  [ 48.6% full]  ElecImmersionInSummer
+            sample: ['YES', 'NO ', 'NO ']
+  [ 48.6% full]  CombiBoiler
+            sample: ['None                          ', 'None                          ', 'Instantaneous, without keep-ho']
+  [ 48.6% full]  KeepHotFacility
+            sample: ['None                          ', 'None                          ', 'None                          ']
+  [ 48.6% full]  WaterStorageVolume
+            sample: [95.0, 190.0, 0.0]
+  [ 48.6% full]  DeclaredLossFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 48.6% full]  TempFactorUnadj
+            sample: [0.6, 0.6, 0.0]
+  [ 48.6% full]  TempFactorMultiplier
+            sample: [1.0, 0.9, 0.0]
+  [ 48.6% full]  InsulationType
+            sample: ['Factory Insulated             ', 'Factory Insulated             ', 'None                          ']
+  [ 48.6% full]  InsulationThickness
+            sample: [30.0, 25.0, 0.0]
+  [ 48.6% full]  PrimaryCircuitLoss
+            sample: ['Boiler with uninsulated primar', 'Boiler with insulated primary ', 'Combi boiler                  ']
+  [ 48.6% full]  CombiBoilerAddLoss
+            sample: [0.0, 0.0, 554.022]
+  [ 48.6% full]  ElecConsumpKeepHot
+            sample: [0.0, 0.0, 0.0]
+  [  4.2% full]  ApertureArea
+            sample: [2.385, 3.81, 2.228]
+  [  4.2% full]  ZeroLossCollectorEff
+            sample: [0.605, 0.8, 0.792]
+  [  4.2% full]  CollectorHeatLossCoEff
+            sample: [0.85, 4.17, 1.62]
+  [  4.2% full]  AnnualSolarRadiation
+            sample: [1021.0, 1074.0, 1072.0]
+  [  4.2% full]  OvershadingFactor
+            sample: [1.0, 1.0, 1.0]
+  [100.0% full]  CylinderStat
+            sample: ['NO ', 'NO ', 'NO ']
+  [  4.2% full]  SolarStorageVolume
+            sample: [127.0, 80.0, 105.0]
+  [  1.7% full]  VolumeOfPreHeatStore
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  CombinedCylinder
+            sample: ['NO ', 'NO ', 'NO ']
+  [  4.2% full]  ElectricityConsumption
+            sample: [75.0, 75.0, 75.0]
+  [100.0% full]  SWHPumpSolarPowered
+            sample: ['NO ', 'NO ', 'NO ']
+  [100.0% full]  ChargingBasisHeatConsumed
+            sample: ['NO ', 'NO ', 'NO ']
+  [  1.7% full]  gsdHSSupplHeatFraction
+            sample: [10.0, 0.0, 0.0]
+  [  1.7% full]  gsdHSSupplSystemEff
+            sample: [60.0, 0.0, 0.0]
+  [  1.7% full]  DistLossFactor
+            sample: [1.05, 1.05, 1.1]
+  [  1.7% full]  CHPUnitHeatFraction
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  CHPSystemType
+            sample: [1.0, 1.0, 1.0]
+  [  1.7% full]  CHPElecEff
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  CHPHeatEff
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  CHPFuelType
+            sample: [1.0, 1.0, 1.0]
+  [  1.7% full]  SupplHSFuelTypeID
+            sample: [15.0, 1.0, 1.0]
+  [  0.7% full]  gsdSHRenewableResources
+            sample: ['No', ' ', 'No']
+  [  0.7% full]  gsdWHRenewableResources
+            sample: ['No', ' ', 'No']
+  [  1.7% full]  SolarHeatFraction
+            sample: [0.0, 0.0, 0.0]
+  [ 97.8% full]  DeliveredLightingEnergy
+            sample: [299.302, 2377.426, 578.293]
+  [ 97.8% full]  DeliveredEnergyPumpsFans
+            sample: [299.0, 750.0, 214.0]
+  [ 97.2% full]  DeliveredEnergyMainWater
+            sample: [2005.864, 5824.373, 2912.7]
+  [ 97.2% full]  DeliveredEnergyMainSpace
+            sample: [5379.364, 32680.209, 4137.627]
+  [ 98.8% full]  PrimaryEnergyLighting
+            sample: [724.31, 5753.37, 1399.47]
+  [ 98.8% full]  PrimaryEnergyPumpsFans
+            sample: [723.58, 1815.0, 517.88]
+  [ 98.6% full]  PrimaryEnergyMainWater
+            sample: [2206.45, 6406.81, 3203.97]
+  [ 98.6% full]  PrimaryEnergyMainSpace
+            sample: [5917.3, 35948.23, 4551.39]
+  [ 97.8% full]  CO2Lighting
+            sample: [156.834, 1245.771, 303.026]
+  [ 97.8% full]  CO2PumpsFans
+            sample: [156.676, 393.0, 112.136]
+  [ 97.0% full]  CO2MainWater
+            sample: [545.595, 1584.229, 591.278]
+  [ 97.0% full]  CO2MainSpace
+            sample: [1463.187, 8889.017, 839.938]
+  [100.0% full]  GroundFloorArea
+            sample: [32.83, 163.53, 82.39]
+  [100.0% full]  GroundFloorHeight
+            sample: [2.38, 2.62, 2.67]
+  [100.0% full]  FirstFloorArea
+            sample: [32.83, 128.79, 0.0]
+  [100.0% full]  FirstFloorHeight
+            sample: [2.66, 3.16, 0.0]
+  [100.0% full]  SecondFloorArea
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  SecondFloorHeight
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  ThirdFloorArea
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  ThirdFloorHeight
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  ThermalBridgingFactor
+            sample: [0.15, 0.15, 0.15]
+  [100.0% full]  ThermalMassCategory
+            sample: ['Medium-high         ', 'Medium-high         ', 'Medium              ']
+  [ 89.6% full]  PredominantRoofTypeArea
+            sample: [32.83, 66.33, 82.39]
+  [ 89.6% full]  PredominantRoofType
+            sample: ['Pitch Roof-Insul.on Ceiling   ', 'Pitch Roof-Insul.on Ceiling   ', 'Pitch Roof-Insul.on Ceiling   ']
+  [100.0% full]  LowEnergyLightingPercent
+            sample: [100.0, 19.0, 63.0]
+  [ 34.0% full]  TotalDeliveredEnergy
+            sample: [9793.228, 37970.77, 27771.127]
+  [ 72.4% full]  DeliveredEnergySecondarySpace
+            sample: [970.145, 11502.708, 6359.055]
+  [ 37.0% full]  DeliveredEnergySupplementaryWater
+            sample: [839.553, 0.0, 0.0]
+  [100.0% full]  LivingAreaPercent
+            sample: [18.215, 19.3555, 19.4562]
+  [ 72.2% full]  CO2SecondarySpace
+            sample: [357.984, 4509.062, 2346.491]
+  [ 37.0% full]  CO2SupplementaryWater
+            sample: [343.377, 0.0, 0.0]
+  [ 98.6% full]  PrimaryEnergySecondarySpace
+            sample: [1067.16, 13803.25, 0.0]
+  [ 98.8% full]  PrimaryEnergySupplementaryWater
+            sample: [1746.27, 0.0, 0.0]
+  [100.0% full]  HESSchemeUpgrade
+            sample: [0, 0, 0]
+  [100.0% full]  RoomInRoofArea
+            sample: [0.0, 0.0, 0.0]
+  [100.0% full]  PurposeOfRating
+            sample: ['Social housing letting', 'Grant Support', 'Private Letting']
+  [100.0% full]  DateOfAssessment
+            sample: ['Sep 10 2013 12:00AM', 'Aug 15 2013 12:00AM', 'Sep 11 2013 12:00AM']
+  [ 98.3% full]  FirstEnergyTypeId
+            sample: [1.0, 1.0, 1.0]
+  [ 98.3% full]  FirstEnergyType_Description
+            sample: ['Renewable Thermal', 'Renewable Thermal', 'Renewable Thermal']
+  [ 12.5% full]  FirstEnerProdComment
+            sample: ['Nutech Solar', 'solar', 'solar']
+  [ 98.3% full]  FirstEnerProdDelivered
+            sample: [0.0, 0.0, 0.0]
+  [ 98.3% full]  FirstPartLTotalContribution
+            sample: [0.0, 0.0, 0.0]
+  [ 98.3% full]  FirstEnerProdConvFactor
+            sample: ['0', '0', '0']
+  [ 98.3% full]  FirstEnerProdCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [  0.1% full]  FirstEnerConsumedComment
+            sample: ['solar', 'solar', 'solar']
+  [ 98.3% full]  FirstEnerConsumedDelivered
+            sample: ['0', '0', '0']
+  [ 98.3% full]  FirstEnerConsumedConvFactor
+            sample: ['0', '0', '0']
+  [ 98.3% full]  FirstEnerConsumedCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  SecondEnergyTypeId
+            sample: [1.0, 1.0, 1.0]
+  [ 98.1% full]  SecondEnergyType_Description
+            sample: ['Renewable Thermal', 'Renewable Thermal', 'Renewable Thermal']
+  [  0.5% full]  SecondEnerProdComment
+            sample: ['Solar p.v.', 'Heat Recovery', 'pellets']
+  [ 98.1% full]  SecondEnerProdDelivered
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  SecondPartLTotalContribution
+            sample: ['0', '0', '0']
+  [ 98.1% full]  SecondEnerProdConvFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  SecondEnerProdCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [  0.0% full]  SecondEnerConsumedComment
+            sample: ['0', 'Electricity', 'none']
+  [ 98.1% full]  SecondEnerConsumedDelivered
+            sample: ['0', '0', '0']
+  [ 98.1% full]  SecondEnerConsumedConvFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  SecondEnerConsumedCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdEnergyTypeId
+            sample: [1.0, 1.0, 1.0]
+  [ 98.1% full]  ThirdEnergyType_Description
+            sample: ['Renewable Thermal', 'Renewable Thermal', 'Renewable Thermal']
+  [  0.0% full]  ThirdEnerProdComment
+            sample: ['0', 'none', 'm']
+  [ 98.1% full]  ThirdEnerProdDelivered
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdPartLTotalContribution
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdEnerProdConvFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdEnerProdCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [  0.0% full]  ThirdEnerConsumedComment
+            sample: ['none', '1592  6 panels', '1592  6 panels']
+  [ 98.1% full]  ThirdEnerConsumedDelivered
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdEnerConsumedConvFactor
+            sample: [0.0, 0.0, 0.0]
+  [ 98.1% full]  ThirdEnerConsumedCO2EmissionFactor
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  FirstBoilerFuelType
+            sample: [5.0, 2.0, 2.0]
+  [  1.7% full]  FirstHeatGenPlantEff
+            sample: [70.0, 80.0, 80.0]
+  [  1.7% full]  FirstPercentageHeat
+            sample: [100.0, 100.0, 100.0]
+  [  1.7% full]  SecondBoilerFuelType
+            sample: [1.0, 1.0, 1.0]
+  [  1.7% full]  SecondHeatGenPlantEff
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  SecondPercentageHeat
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  ThirdBoilerFuelType
+            sample: [1.0, 1.0, 1.0]
+  [  1.7% full]  ThirdHeatGenPlantEff
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  ThirdPercentageHeat
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  SolarSpaceHeatingSystem
+            sample: [0.0, 0.0, 0.0]
+  [  1.7% full]  TotalPrimaryEnergyFact
+            sample: [1.65, 1.444, 1.513]
+  [  1.7% full]  TotalCO2Emissions
+            sample: [0.408, 0.266, 0.279]
+  [ 76.7% full]  FirstWallType_Description
+            sample: ['300mm Cavity', 'Stone', 'Solid Mass Concrete']
+  [ 62.0% full]  FirstWallDescription
+            sample: ['pumped with bead', 'Main House', 'e xtra therm']
+  [100.0% full]  FirstWallArea
+            sample: [78.06, 113.94, 20.41]
+  [100.0% full]  FirstWallUValue
+            sample: [0.3, 2.1, 0.227]
+  [ 99.9% full]  FirstWallIsSemiExposed
+            sample: ['No', 'No', 'No']
+  [ 99.0% full]  FirstWallAgeBandId
+            sample: [7.0, 2.0, 1.0]
+  [ 99.9% full]  FirstWallTypeId
+            sample: [4.0, 1.0, 6.0]
+  [ 33.1% full]  SecondWallType_Description
+            sample: ['300mm Cavity', 'Solid Mass Concrete', '300mm Cavity']
+  [ 35.4% full]  SecondWallDescription
+            sample: ['Extension 1', 'w xtratherm', 'Velux tunnel in attic space']
+  [ 48.6% full]  SecondWallArea
+            sample: [90.54, 19.39, 38.54]
+  [ 48.6% full]  SecondWallUValue
+            sample: [0.55, 0.227, 2.1]
+  [ 48.5% full]  SecondWallIsSemiExposed
+            sample: ['No', 'No', 'No']
+  [ 48.1% full]  SecondWallAgeBandId
+            sample: [8.0, 1.0, 5.0]
+  [ 48.5% full]  SecondWallTypeId
+            sample: [4.0, 6.0, 10.0]
+  [ 13.4% full]  ThirdWallType_Description
+            sample: ['300mm Filled Cavity', '300mm Cavity', '300mm Cavity']
+  [ 14.9% full]  ThirdWallDescription
+            sample: ['Extension 2', 'first flr > main (side)', '1970S Cavity wall']
+  [ 18.0% full]  ThirdWallArea
+            sample: [32.1, 13.03, 28.74]
+  [ 18.0% full]  ThirdWallUValue
+            sample: [1.51, 0.55, 1.78]
+  [ 18.0% full]  ThirdWallIsSemiExposed
+            sample: ['No', 'No', 'No']
+  [ 17.7% full]  ThirdWallAgeBandId
+            sample: [2.0, 8.0, 5.0]
+  [ 18.0% full]  ThirdWallTypeId
+            sample: [11.0, 5.0, 4.0]
+  [ 76.1% full]  SA_Code
+            sample: ['247094005', '167082021', '37027011']
+  [ 76.1% full]  prob_smarea_error_0corr
+            sample: [3.1330974e-05, 0.0025, 5.5623e-07]
+  [ 76.1% full]  prob_smarea_error_100corr
+            sample: [0.0025, 0.0025, 0.0025]
+  [ 48.5% full]  RER
+            sample: [0.555, 0.547, 0.0]
+  [ 48.5% full]  RenewEPnren
+            sample: [4814.29, 5134.75, 16551.9]
+  [ 48.5% full]  RenewEPren
+            sample: [6012.01, 6199.45, 0.0]
+  [ 55.7% full]  CPC
+            sample: [0.548, 0.764, 1.171]
+  [ 55.7% full]  EPC
+            sample: [0.56, 0.852, 0.98]
+
+── Columns with >50% missing data (candidates to drop) ──
+  StorageLosses  —  51.4% null
+  ManuLossFactorAvail  —  51.4% null
+  SolarHotWaterHeating  —  51.4% null
+  ElecImmersionInSummer  —  51.4% null
+  CombiBoiler  —  51.4% null
+  KeepHotFacility  —  51.4% null
+  WaterStorageVolume  —  51.4% null
+  DeclaredLossFactor  —  51.4% null
+  TempFactorUnadj  —  51.4% null
+  TempFactorMultiplier  —  51.4% null
+  InsulationType  —  51.4% null
+  InsulationThickness  —  51.4% null
+  PrimaryCircuitLoss  —  51.4% null
+  CombiBoilerAddLoss  —  51.4% null
+  ElecConsumpKeepHot  —  51.4% null
+  ApertureArea  —  95.8% null
+  ZeroLossCollectorEff  —  95.8% null
+  CollectorHeatLossCoEff  —  95.8% null
+  AnnualSolarRadiation  —  95.8% null
+  OvershadingFactor  —  95.8% null
+  SolarStorageVolume  —  95.8% null
+  VolumeOfPreHeatStore  —  98.3% null
+  ElectricityConsumption  —  95.8% null
+  gsdHSSupplHeatFraction  —  98.3% null
+  gsdHSSupplSystemEff  —  98.3% null
+  DistLossFactor  —  98.3% null
+  CHPUnitHeatFraction  —  98.3% null
+  CHPSystemType  —  98.3% null
+  CHPElecEff  —  98.3% null
+  CHPHeatEff  —  98.3% null
+  CHPFuelType  —  98.3% null
+  SupplHSFuelTypeID  —  98.3% null
+  gsdSHRenewableResources  —  99.3% null
+  gsdWHRenewableResources  —  99.3% null
+  SolarHeatFraction  —  98.3% null
+  TotalDeliveredEnergy  —  66.0% null
+  DeliveredEnergySupplementaryWater  —  63.0% null
+  CO2SupplementaryWater  —  63.0% null
+  FirstEnerProdComment  —  87.5% null
+  FirstEnerConsumedComment  —  99.9% null
+  SecondEnerProdComment  —  99.5% null
+  SecondEnerConsumedComment  —  100.0% null
+  ThirdEnerProdComment  —  100.0% null
+  ThirdEnerConsumedComment  —  100.0% null
+  FirstBoilerFuelType  —  98.3% null
+  FirstHeatGenPlantEff  —  98.3% null
+  FirstPercentageHeat  —  98.3% null
+  SecondBoilerFuelType  —  98.3% null
+  SecondHeatGenPlantEff  —  98.3% null
+  SecondPercentageHeat  —  98.3% null
+  ThirdBoilerFuelType  —  98.3% null
+  ThirdHeatGenPlantEff  —  98.3% null
+  ThirdPercentageHeat  —  98.3% null
+  SolarSpaceHeatingSystem  —  98.3% null
+  TotalPrimaryEnergyFact  —  98.3% null
+  TotalCO2Emissions  —  98.3% null
+  SecondWallType_Description  —  66.9% null
+  SecondWallDescription  —  64.6% null
+  SecondWallArea  —  51.4% null
+  SecondWallUValue  —  51.4% null
+  SecondWallIsSemiExposed  —  51.5% null
+  SecondWallAgeBandId  —  51.9% null
+  SecondWallTypeId  —  51.5% null
+  ThirdWallType_Description  —  86.6% null
+  ThirdWallDescription  —  85.1% null
+  ThirdWallArea  —  82.0% null
+  ThirdWallUValue  —  82.0% null
+  ThirdWallIsSemiExposed  —  82.0% null
+  ThirdWallAgeBandId  —  82.3% null
+  ThirdWallTypeId  —  82.0% null
+  RER  —  51.5% null
+  RenewEPnren  —  51.5% null
+  RenewEPren  —  51.5% null
+
+── Categorical Columns: Value Counts ────────────────────
+  CountyName  (100.0% full, 55 unique values)
+    Co. Cork                                              131,010
+    Co. Dublin                                            108,073
+    Co. Kildare                                            65,274
+    Co. Meath                                              55,545
+    Co. Galway                                             50,334
+  DwellingTypeDescr  (100.0% full, 11 unique values)
+    Detached house                                        413,285
+    Semi-detached house                                   363,568
+    Mid-terrace house                                     186,327
+    End of terrace house                                  104,053
+    Mid-floor apartment                                   102,646
+  TypeofRating  (100.0% full, 3 unique values)
+    Existing                                             1,123,321
+    Final                                                 202,901
+    Provisional                                            38,420
+  EnergyRating  (100.0% full, 15 unique values)
+    A2                                                    160,853
+    C2                                                    144,400
+    C1                                                    140,275
+    C3                                                    130,784
+    D1                                                    121,865
+  MainSpaceHeatingFuel  (98.3% full, 21 unique values)
+    Mains Gas                                             462,299
+    Heating Oil                                           453,491
+    Electricity                                           358,991
+    Solid Multi-Fuel                                       33,496
+    Bulk LPG (propane or butane)                           16,490
+  MainWaterHeatingFuel  (98.3% full, 21 unique values)
+    Mains Gas                                             459,798
+    Heating Oil                                           448,743
+    Electricity                                           371,192
+    Solid Multi-Fuel                                       30,164
+    Bulk LPG (propane or butane)                           16,431
+  MultiDwellingMPRN  (100.0% full, 2 unique values)
+    NO                                                   1,354,638
+    YES                                                    10,004
+  DraftLobby  (98.3% full, 2 unique values)
+    NO                                                   1,105,297
+    YES                                                   235,540
+  VentilationMethod  (98.3% full, 6 unique values)
+    Natural vent.                                        1,172,822
+    Whole house extract vent.                              89,851
+    Bal.whole mech.vent heat recvr                         73,163
+    Pos input vent.- loft                                   2,665
+    Bal.whole mech.vent no heat re                          1,314
+  StructureType  (98.3% full, 4 unique values)
+    Masonry                                              1,189,723
+    Please select                                          76,988
+    Timber or Steel Frame                                  68,860
+    Insulated Conctete Form                                 5,266
+  SuspendedWoodenFloor  (98.3% full, 3 unique values)
+    No                                                   1,240,502
+    Yes (Unsealed)                                         82,454
+    Yes (Sealed)                                           17,881
+  PermeabilityTest  (98.3% full, 2 unique values)
+    NO                                                   1,122,759
+    YES                                                   218,078
+  CHBoilerThermostatControlled  (100.0% full, 2 unique values)
+    NO                                                    714,753
+    YES                                                   649,889
+  OBBoilerThermostatControlled  (100.0% full, 2 unique values)
+    NO                                                   1,233,252
+    YES                                                   131,390
+  OBPumpInsideDwelling  (100.0% full, 2 unique values)
+    NO                                                   1,269,140
+    YES                                                    95,502
+  WarmAirHeatingSystem  (100.0% full, 2 unique values)
+    NO                                                   1,360,817
+    YES                                                     3,825
+  UndergroundHeating  (100.0% full, 2 unique values)
+    NO                                                   1,287,498
+    YES                                                    77,144
+  StorageLosses  (48.6% full, 2 unique values)
+    YES                                                   624,427
+    NO                                                     38,273
+  ManuLossFactorAvail  (48.6% full, 2 unique values)
+    NO                                                    576,167
+    YES                                                    86,533
+  SolarHotWaterHeating  (48.6% full, 2 unique values)
+    NO                                                    628,548
+    YES                                                    34,152
+  ElecImmersionInSummer  (48.6% full, 2 unique values)
+    NO                                                    460,032
+    YES                                                   202,668
+  CombiBoiler  (48.6% full, 4 unique values)
+    None                                                  636,311
+    Instantaneous, without keep-ho                         18,430
+    Storage combi boiler store vol                          4,430
+    Instantaneous, with keep-hot f                          3,529
+  KeepHotFacility  (48.6% full, 3 unique values)
+    None                                                  659,731
+    keep-hot facility, controlled                           2,170
+    keep-hot facility, not control                            799
+  InsulationType  (48.6% full, 3 unique values)
+    Factory Insulated                                     418,291
+    Loose Jacket                                          160,609
+    None                                                   83,800
+  PrimaryCircuitLoss  (48.6% full, 9 unique values)
+    Boiler with uninsulated primar                        447,682
+    Boiler with insulated primary                          88,655
+    Electric immersion heater                              74,743
+    Combi boiler                                           25,588
+    None                                                    9,544
+  CylinderStat  (100.0% full, 2 unique values)
+    NO                                                   1,320,626
+    YES                                                    44,016
+  CombinedCylinder  (100.0% full, 2 unique values)
+    NO                                                   1,314,571
+    YES                                                    50,071
+  SWHPumpSolarPowered  (100.0% full, 2 unique values)
+    NO                                                   1,362,651
+    YES                                                     1,991
+  ChargingBasisHeatConsumed  (100.0% full, 2 unique values)
+    NO                                                   1,347,214
+    YES                                                    17,428
+  gsdSHRenewableResources  (0.7% full, 6 unique values)
+    No                                                      8,391
+                                                              792
+    Woodchip/Pellet                                            58
+    Other                                                      17
+    Heat Pump                                                   7
+  gsdWHRenewableResources  (0.7% full, 6 unique values)
+    No                                                      8,392
+                                                              792
+    Woodchip/Pellet                                            58
+    Other                                                      17
+    Heat Pump                                                   7
+  ThermalMassCategory  (100.0% full, 5 unique values)
+    Medium                                                563,854
+    Medium-high                                           341,249
+    Medium-low                                            217,544
+    High                                                  161,106
+    Low                                                    80,889
+  PredominantRoofType  (89.6% full, 7 unique values)
+    Pitch Roof-Insul.on Ceiling                          1,025,768
+    Flat Roof                                              74,476
+    Pitch Roof-Insul.on Rafter                             70,469
+    Room in Roof-Insul.on side                             48,403
+                                                            2,341
+  PurposeOfRating  (100.0% full, 7 unique values)
+    Sale                                                  532,315
+    Grant Support                                         363,091
+    Unknown                                               175,345
+    Private Letting                                        87,432
+    Social housing letting                                 72,727
+  DateOfAssessment  (100.0% full, 6593 unique values)
+    Nov 21 2024 12:00AM                                       795
+    Jul 15 2025 12:00AM                                       784
+    Nov 20 2024 12:00AM                                       767
+    Apr  3 2025 12:00AM                                       765
+    Apr 25 2024 12:00AM                                       760
+  FirstEnergyType_Description  (98.3% full, 3 unique values)
+    Renewable Thermal                                    1,167,900
+    Renewable Electrical                                  172,006
+    Not Renewable                                             930
+  FirstEnerProdComment  (12.5% full, 65979 unique values)
+    PV                                                      6,854
+    PV Panels                                               3,808
+    Solar PV                                                3,700
+    PV Output                                               2,965
+    Additional Renewable Contribut                          2,094
+  FirstEnerProdConvFactor  (98.3% full, 39 unique values)
+    0                                                    1,163,585
+    1.75                                                  107,576
+    2.08                                                   59,243
+    2.19                                                    5,066
+    2.37                                                    1,922
+  FirstEnerConsumedComment  (0.1% full, 175 unique values)
+    Air source heat pump                                      375
+    0                                                         342
+    Heat pump                                                 186
+    none                                                      167
+    solar                                                      94
+  FirstEnerConsumedDelivered  (98.3% full, 63 unique values)
+    0                                                    1,340,469
+    5.75                                                      183
+    5.67                                                       54
+    75                                                         26
+    5.76                                                       15
+  FirstEnerConsumedConvFactor  (98.3% full, 19 unique values)
+    0                                                    1,339,785
+    2.08                                                      774
+    2.19                                                       82
+    1.1                                                        77
+    1                                                          45
+  SecondEnergyType_Description  (98.1% full, 4 unique values)
+    Renewable Thermal                                    1,330,581
+    Renewable Electrical                                    8,079
+    Not Renewable                                             702
+    No                                                          3
+  SecondEnerProdComment  (0.5% full, 4815 unique values)
+    4 x (360W) PV Panels Facing We                            232
+    3 No. 380W PV Panels                                      154
+    PV 300 30deg S 10- 2578 6-1547                            143
+    Trina Solar PV Panels                                     112
+    Solar PV                                                  104
+  SecondPartLTotalContribution  (98.1% full, 1158 unique values)
+    0                                                    1,337,266
+    277.01                                                     41
+    1206                                                       30
+    368.58                                                     30
+    919.96                                                     28
+  SecondEnerConsumedComment  (0.0% full, 36 unique values)
+    1206                                                       24
+    1074                                                       13
+    NONE                                                       12
+    0                                                           7
+    996.67 No over shade                                        6
+  SecondEnerConsumedDelivered  (98.1% full, 7 unique values)
+    0                                                    1,339,357
+    1397                                                        1
+    554                                                         1
+    2280                                                        1
+    Yes                                                         1
+  ThirdEnergyType_Description  (98.1% full, 5 unique values)
+    Renewable Thermal                                    1,337,707
+    Renewable Electrical                                      980
+    Not Renewable                                             675
+    0.050000000000                                              2
+    0.000002633546                                              1
+  ThirdEnerProdComment  (0.0% full, 435 unique values)
+    PV e/w 30deg  2 panels 354                                 35
+    1                                                          25
+    heat pump                                                  20
+    AtW HP - DEAP HP Tool 2016                                 17
+    Solar PV- 5 Panels @300W South                             13
+  ThirdEnerConsumedComment  (0.0% full, 10 unique values)
+    241                                                        24
+    1700 - 850 - 425                                            4
+    1592  6 panels                                              3
+    1592  6 panels 1327 for 5 pane                              2
+    0                                                           2
+  FirstWallType_Description  (76.7% full, 9 unique values)
+    300mm Cavity                                          396,062
+    300mm Filled Cavity                                   255,652
+    Timber Frame                                          122,080
+    Other                                                  76,501
+    Stone                                                  66,889
+  FirstWallDescription  (62.0% full, 186737 unique values)
+    External Walls                                         14,328
+    External Wall                                          10,944
+    Walls                                                   9,686
+    Main Walls                                              8,911
+    External walls                                          8,165
+  FirstWallIsSemiExposed  (99.9% full, 2 unique values)
+    No                                                   1,347,640
+    Yes                                                    15,391
+  SecondWallType_Description  (33.1% full, 9 unique values)
+    300mm Cavity                                          133,561
+    Timber Frame                                          127,510
+    300mm Filled Cavity                                    63,052
+    Stone                                                  33,358
+    Concrete Hollow Block                                  31,755
+  SecondWallDescription  (35.4% full, 159518 unique values)
+    Extension                                               9,831
+    extension                                               4,124
+    ext                                                     2,799
+    knee walls                                              2,191
+    Front Wall                                              2,066
+  SecondWallIsSemiExposed  (48.5% full, 2 unique values)
+    No                                                    492,452
+    Yes                                                   169,690
+  ThirdWallType_Description  (13.4% full, 11 unique values)
+    Timber Frame                                           61,171
+    300mm Cavity                                           48,418
+    300mm Filled Cavity                                    24,470
+    Stone                                                  15,266
+    Concrete Hollow Block                                  11,390
+  ThirdWallDescription  (14.9% full, 92668 unique values)
+    Extension                                               1,574
+    Front Wall                                              1,347
+    Front wall                                              1,004
+    Front                                                     928
+    front                                                     760
+  ThirdWallIsSemiExposed  (18.0% full, 4 unique values)
+    No                                                    170,439
+    Yes                                                    74,817
+    13364.9                                                     1
+    19936.8                                                     1
+  SA_Code  (76.1% full, 25147 unique values)
+    267103001/01                                            1,381
+    267028004/02                                              882
+    268071024                                                 774
+    267092026/267092050                                       707
+    267069001                                                 705

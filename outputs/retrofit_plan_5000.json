@@ -1,0 +1,64 @@
+{
+  "budget": 5000,
+  "co2_baseline_kg": 7694.33096592855,
+  "co2_after_kg": 3558.8068997038217,
+  "co2_saved_kg": 4135.524066224728,
+  "co2_reduction_pct": 53.74767584780717,
+  "total_gross_cost": 13483,
+  "total_grant": 9000,
+  "total_net_cost": 4483,
+  "annual_saving_eur": 1116.5914978806766,
+  "payback_years": 4.014897129799811,
+  "upgrades": [
+    {
+      "id": "attic_insulation",
+      "name": "Attic Insulation",
+      "description": "Install 300mm mineral wool insulation. Grant often covers full cost.",
+      "gross_cost": 1500,
+      "grant_amount": 1500,
+      "net_cost": 0,
+      "co2_saved_kg": 583.5546678768696,
+      "co2_saved_pct": 7.584215839699669
+    },
+    {
+      "id": "cavity_wall_insulation",
+      "name": "Cavity Wall Insulation",
+      "description": "Pump EPS bead insulation into existing wall cavity. Not for solid/stone walls.",
+      "gross_cost": 1983,
+      "grant_amount": 1700,
+      "net_cost": 283,
+      "co2_saved_kg": 1732.3502542393517,
+      "co2_saved_pct": 22.514631381343136
+    },
+    {
+      "id": "floor_insulation",
+      "name": "Floor Insulation",
+      "description": "Insulate ground floor. Rigid boards under screed or blown under suspended floors.",
+      "gross_cost": 6000,
+      "grant_amount": 3500,
+      "net_cost": 2500,
+      "co2_saved_kg": 825.9108230763286,
+      "co2_saved_pct": 10.734017378945149
+    },
+    {
+      "id": "external_door",
+      "name": "Insulated External Door",
+      "description": "Replace external door(s) with insulated units. Max 2 doors per application.",
+      "gross_cost": 2500,
+      "grant_amount": 1600,
+      "net_cost": 900,
+      "co2_saved_kg": 203.0748918643758,
+      "co2_saved_pct": 2.639279396267415
+    },
+    {
+      "id": "heating_controls",
+      "name": "Heating Controls Upgrade",
+      "description": "Smart thermostat, TRVs, zone controls. Consistent 8-12% energy saving.",
+      "gross_cost": 1500,
+      "grant_amount": 700,
+      "net_cost": 800,
+      "co2_saved_kg": 603.1402696015475,
+      "co2_saved_pct": 7.838761710047662
+    }
+  ]
+}

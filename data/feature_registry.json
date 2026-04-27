@@ -1,0 +1,193 @@
+{
+  "CountyName": {
+    "rename": "county",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Irish county. 100% full. Climate zone proxy."
+  },
+  "DwellingTypeDescr": {
+    "rename": "house_type",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Detached, Semi-detached, Terraced, Apartment. 100% full."
+  },
+  "Year_of_Construction": {
+    "rename": "year_built",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Year built. 100% full. Strong proxy for insulation standards."
+  },
+  "GroundFloorArea(sq m)": {
+    "rename": "floor_area_m2",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Ground floor area m2. 100% full."
+  },
+  "FloorArea": {
+    "rename": "total_floor_area_m2",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Total floor area m2. 100% full."
+  },
+  "WallArea": {
+    "rename": "wall_area_m2",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Total wall area m2. 100% full."
+  },
+  "RoofArea": {
+    "rename": "roof_area_m2",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Roof area m2. 100% full."
+  },
+  "WindowArea": {
+    "rename": "window_area_m2",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Window area m2. 100% full."
+  },
+  "NoStoreys": {
+    "rename": "num_storeys",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Number of storeys. 100% full."
+  },
+  "UValueWall": {
+    "rename": "uvalue_wall",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Wall U-value W/m2K. Lower = better insulation. 100% full."
+  },
+  "UValueRoof": {
+    "rename": "uvalue_roof",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Roof U-value W/m2K. 100% full."
+  },
+  "UValueFloor": {
+    "rename": "uvalue_floor",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Floor U-value W/m2K. 100% full."
+  },
+  "UValueWindow": {
+    "rename": "uvalue_window",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Window U-value W/m2K. 100% full."
+  },
+  "UvalueDoor": {
+    "rename": "uvalue_door",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Door U-value W/m2K. 100% full."
+  },
+  "LowEnergyLightingPercent": {
+    "rename": "low_energy_lighting_pct",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Percentage of low energy lighting. 100% full."
+  },
+  "PredominantRoofType": {
+    "rename": "roof_type",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Predominant roof type. 100% full."
+  },
+  "MainSpaceHeatingFuel": {
+    "rename": "heating_fuel",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Main space heating fuel. 98.3% full. Key for upgrade modelling."
+  },
+  "MainWaterHeatingFuel": {
+    "rename": "water_heating_fuel",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Main water heating fuel. 98.3% full."
+  },
+  "HSMainSystemEfficiency": {
+    "rename": "heating_efficiency",
+    "type": "numeric",
+    "leakage_risk": false,
+    "notes": "Heating system efficiency %. 98.3% full."
+  },
+  "FirstWallType_Description": {
+    "rename": "wall_type",
+    "type": "categorical",
+    "leakage_risk": false,
+    "notes": "Wall construction type. 76.7% full. Cavity/Solid/Timber/Stone."
+  },
+  "CO2MainSpace": {
+    "rename": "co2_main_space",
+    "type": "numeric",
+    "leakage_risk": false,
+    "target_component": true,
+    "notes": "CO2 from main space heating kg/yr. 97% full. Part of target."
+  },
+  "CO2MainWater": {
+    "rename": "co2_main_water",
+    "type": "numeric",
+    "leakage_risk": false,
+    "target_component": true,
+    "notes": "CO2 from water heating kg/yr. 97% full. Part of target."
+  },
+  "CO2Lighting": {
+    "rename": "co2_lighting",
+    "type": "numeric",
+    "leakage_risk": false,
+    "target_component": true,
+    "notes": "CO2 from lighting kg/yr. 97.8% full. Part of target."
+  },
+  "CO2PumpsFans": {
+    "rename": "co2_pumps_fans",
+    "type": "numeric",
+    "leakage_risk": false,
+    "target_component": true,
+    "notes": "CO2 from pumps/fans kg/yr. 97.8% full. Part of target."
+  },
+  "CO2SecondarySpace": {
+    "rename": "co2_secondary_space",
+    "type": "numeric",
+    "leakage_risk": false,
+    "target_component": true,
+    "notes": "CO2 from secondary heating kg/yr. 72.2% full. NaN treated as 0."
+  },
+  "CO2Rating": {
+    "rename": "co2_rating_per_m2",
+    "type": "numeric",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 CO2 kg/m2/yr. Directly derived from CO2 components. Leakage."
+  },
+  "EnergyRating": {
+    "rename": "energy_rating_label",
+    "type": "categorical",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 BER letter grade A1-G. Derived from CO2. Leakage."
+  },
+  "BerRating": {
+    "rename": "ber_rating_numeric",
+    "type": "numeric",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 Numeric BER rating. Derived from CO2. Leakage."
+  },
+  "MPCDERValue": {
+    "rename": "deap_result",
+    "type": "numeric",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 DEAP calculation result. Derived from energy/CO2. Leakage."
+  },
+  "TotalDeliveredEnergy": {
+    "rename": "total_delivered_energy_kwh",
+    "type": "numeric",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 Only 34% full and directly transforms to CO2. Leakage."
+  },
+  "CO2SupplementaryWater": {
+    "rename": "co2_supplementary_water",
+    "type": "numeric",
+    "leakage_risk": true,
+    "notes": "EXCLUDED \u2014 Only 37% full. Too sparse to include in target reliably."
+  }
+}

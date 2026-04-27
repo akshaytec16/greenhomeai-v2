@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Large data files
+data/BERPublicsearch.csv
+data/greenhomeai.duckdb
+
+# ChromaDB (generated automatically)
+data/chroma_db/
+
+# Trained model files (too large for GitHub)
+models/co2_model.pkl
+models/label_encoders.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite build output
+frontend/dist/
